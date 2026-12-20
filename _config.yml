@@ -7,3 +7,4 @@ baseurl: "" # Lascia vuoto o inserisci il nome della repository se non è una us
 
 plugins:
   - jekyll-feed
+  - jekyll-sitemap
